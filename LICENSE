@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 ioswhatsapp
+Copyright (c) 2026 Tapio Salminen
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -17,5 +17,17 @@ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+---
+
+Third‑Party Notices
+-------------------
+
+This project bundles the `iphone_backup_decrypt` library to enable decryption of
+encrypted iOS backups.  That library is distributed under the MIT license
+and incorporates a BSD 3‑Clause component【313255413058461†L256-L289】.  You must include the
+original copyright notices and licence text from that project if you
+redistribute the bundled binary.  See the upstream `LICENSE.txt` in the
+`iphone_backup_decrypt` repository for details.

@@ -6,7 +6,7 @@ This program extracts WhatsApp media (photos and videos) from iOS backups and or
 
 Before you run this extractor take a backup of your iPhone and locate the resulting local backup folder.
 
-You can run the .exe file directly, just put in the following:
+You can run the .exe file directly (https://github.com/ioswhatsapp/ios-whatsapp-photo-extractor/releases/tag/v1.0.0), just put in the following:
 1. Location of backup folder 
 2. Encryption key if encrypted backup (unencrypted works much faster)
 3. Location for temp folder (gets deleted at the end but can take some space during the extraction process)
